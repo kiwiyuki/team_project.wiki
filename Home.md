@@ -1,8 +1,9 @@
 Welcome to the team_project wiki!
 
-Our team name is monokuro∞
+#Team Name
+**_monokuro∞_**
 
-member list follows as:
+#member list
 
 takayama2669
 
