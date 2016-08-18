@@ -11,5 +11,4 @@ kashiha
 
 SatoshiTanoue
 
-[Tomitabun]()
-[Tomitabuのgithubページ](https://github.com/Tomitabun)
+[Tomitabun](https://github.com/Tomitabun)
